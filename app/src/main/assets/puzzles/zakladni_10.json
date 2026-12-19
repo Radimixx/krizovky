@@ -1,0 +1,203 @@
+{
+ "id": "zakladni_10",
+ "pack": "zakladni",
+ "title": "Starověk a mýty",
+ "difficulty": "HARD",
+ "width": 13,
+ "height": 13,
+ "rows": [
+  "STŘÍBRO######",
+  "O###A########",
+  "N#MOLEKULA###",
+  "E#E#A#A#A##V#",
+  "T#T#D#R#GOLEM",
+  "#SAVANA#U##L#",
+  "F#F###V#N##B#",
+  "ATOM#PARABOLA",
+  "R#R###N##L#O#",
+  "ANALÝZA##A#U#",
+  "O######CÍN#D#",
+  "NĚMCOVÁ##Í###",
+  "#######ARKÝŘ#"
+ ],
+ "clues": [
+  {
+   "number": 1,
+   "dir": "ACROSS",
+   "row": 0,
+   "col": 0,
+   "answer": "STŘÍBRO",
+   "clue": "Kov se značkou Ag"
+  },
+  {
+   "number": 1,
+   "dir": "DOWN",
+   "row": 0,
+   "col": 0,
+   "answer": "SONET",
+   "clue": "Báseň o čtrnácti verších"
+  },
+  {
+   "number": 2,
+   "dir": "DOWN",
+   "row": 0,
+   "col": 4,
+   "answer": "BALADA",
+   "clue": "Pochmurná lyricko-epická báseň"
+  },
+  {
+   "number": 3,
+   "dir": "ACROSS",
+   "row": 2,
+   "col": 2,
+   "answer": "MOLEKULA",
+   "clue": "Skupina sloučených atomů"
+  },
+  {
+   "number": 3,
+   "dir": "DOWN",
+   "row": 2,
+   "col": 2,
+   "answer": "METAFORA",
+   "clue": "Přenesení významu na základě podobnosti"
+  },
+  {
+   "number": 4,
+   "dir": "DOWN",
+   "row": 2,
+   "col": 6,
+   "answer": "KARAVANA",
+   "clue": "Výprava velbloudů pouští"
+  },
+  {
+   "number": 5,
+   "dir": "DOWN",
+   "row": 2,
+   "col": 8,
+   "answer": "LAGUNA",
+   "clue": "Mělká zátoka oddělená od moře"
+  },
+  {
+   "number": 6,
+   "dir": "DOWN",
+   "row": 3,
+   "col": 11,
+   "answer": "VELBLOUD",
+   "clue": "Zvíře s hrby"
+  },
+  {
+   "number": 7,
+   "dir": "ACROSS",
+   "row": 4,
+   "col": 8,
+   "answer": "GOLEM",
+   "clue": "Hliněná bytost rabiho Löwa"
+  },
+  {
+   "number": 8,
+   "dir": "ACROSS",
+   "row": 5,
+   "col": 1,
+   "answer": "SAVANA",
+   "clue": "Travnatá krajina v Africe"
+  },
+  {
+   "number": 9,
+   "dir": "DOWN",
+   "row": 6,
+   "col": 0,
+   "answer": "FARAON",
+   "clue": "Egyptský panovník"
+  },
+  {
+   "number": 10,
+   "dir": "ACROSS",
+   "row": 7,
+   "col": 0,
+   "answer": "ATOM",
+   "clue": "Nejmenší částice prvku"
+  },
+  {
+   "number": 11,
+   "dir": "ACROSS",
+   "row": 7,
+   "col": 5,
+   "answer": "PARABOLA",
+   "clue": "Graf kvadratické funkce"
+  },
+  {
+   "number": 12,
+   "dir": "DOWN",
+   "row": 7,
+   "col": 9,
+   "answer": "BLANÍK",
+   "clue": "Hora se spícími rytíři"
+  },
+  {
+   "number": 13,
+   "dir": "ACROSS",
+   "row": 9,
+   "col": 0,
+   "answer": "ANALÝZA",
+   "clue": "Rozbor"
+  },
+  {
+   "number": 14,
+   "dir": "ACROSS",
+   "row": 10,
+   "col": 7,
+   "answer": "CÍN",
+   "clue": "Kov se značkou Sn"
+  },
+  {
+   "number": 15,
+   "dir": "ACROSS",
+   "row": 11,
+   "col": 0,
+   "answer": "NĚMCOVÁ",
+   "clue": "Autorka Babičky"
+  },
+  {
+   "number": 16,
+   "dir": "ACROSS",
+   "row": 12,
+   "col": 7,
+   "answer": "ARKÝŘ",
+   "clue": "Výstupek na fasádě domu"
+  }
+ ],
+ "secret": {
+  "answer": "LEGENDA",
+  "clue": "Pověst o světci nebo hrdinovi",
+  "cells": [
+   [
+    2,
+    4
+   ],
+   [
+    2,
+    5
+   ],
+   [
+    4,
+    8
+   ],
+   [
+    4,
+    11
+   ],
+   [
+    8,
+    6
+   ],
+   [
+    10,
+    11
+   ],
+   [
+    12,
+    7
+   ]
+  ]
+ }
+}

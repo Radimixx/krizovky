@@ -1,0 +1,191 @@
+{
+ "id": "priroda_03",
+ "pack": "priroda",
+ "title": "Stromy a květiny",
+ "difficulty": "HARD",
+ "width": 13,
+ "height": 13,
+ "rows": [
+  "#######K#H#Š#",
+  "JEDLE#MODŘÍN#",
+  "E##I#V#P#I#E#",
+  "Ž##Š#Č#R#B#K#",
+  "E#JEZEVEC#M##",
+  "K##J#L#T##RYS",
+  "#KONVALINKA#N",
+  "#A#Í###N##V#Ě",
+  "#P#KAŠTAN#E#Ž",
+  "#R########N#E",
+  "#A#BOROVICE#N",
+  "#D########C#K",
+  "ŽÍŽALA######A"
+ ],
+ "clues": [
+  {
+   "number": 1,
+   "dir": "DOWN",
+   "row": 0,
+   "col": 7,
+   "answer": "KOPRETINA",
+   "clue": "Bílá luční květina se žlutým středem"
+  },
+  {
+   "number": 2,
+   "dir": "DOWN",
+   "row": 0,
+   "col": 9,
+   "answer": "HŘIB",
+   "clue": "Nejcennější jedlá houba"
+  },
+  {
+   "number": 3,
+   "dir": "DOWN",
+   "row": 0,
+   "col": 11,
+   "answer": "ŠNEK",
+   "clue": "Plž s ulitou"
+  },
+  {
+   "number": 4,
+   "dir": "ACROSS",
+   "row": 1,
+   "col": 0,
+   "answer": "JEDLE",
+   "clue": "Jehličnan se vzpřímenými šiškami"
+  },
+  {
+   "number": 4,
+   "dir": "DOWN",
+   "row": 1,
+   "col": 0,
+   "answer": "JEŽEK",
+   "clue": "Pichlavý savec, který zimu prospí"
+  },
+  {
+   "number": 5,
+   "dir": "DOWN",
+   "row": 1,
+   "col": 3,
+   "answer": "LIŠEJNÍK",
+   "clue": "Soužití houby a řasy"
+  },
+  {
+   "number": 6,
+   "dir": "ACROSS",
+   "row": 1,
+   "col": 6,
+   "answer": "MODŘÍN",
+   "clue": "Jehličnan, který na zimu opadá"
+  },
+  {
+   "number": 7,
+   "dir": "DOWN",
+   "row": 2,
+   "col": 5,
+   "answer": "VČELA",
+   "clue": "Hmyz, který dělá med"
+  },
+  {
+   "number": 8,
+   "dir": "ACROSS",
+   "row": 4,
+   "col": 2,
+   "answer": "JEZEVEC",
+   "clue": "Šelma s pruhovanou hlavou"
+  },
+  {
+   "number": 9,
+   "dir": "DOWN",
+   "row": 4,
+   "col": 10,
+   "answer": "MRAVENEC",
+   "clue": "Pilný hmyz z mraveniště"
+  },
+  {
+   "number": 10,
+   "dir": "ACROSS",
+   "row": 5,
+   "col": 10,
+   "answer": "RYS",
+   "clue": "Největší česká kočkovitá šelma"
+  },
+  {
+   "number": 11,
+   "dir": "DOWN",
+   "row": 5,
+   "col": 12,
+   "answer": "SNĚŽENKA",
+   "clue": "Bílý jarní květ ze sněhu"
+  },
+  {
+   "number": 12,
+   "dir": "ACROSS",
+   "row": 6,
+   "col": 1,
+   "answer": "KONVALINKA",
+   "clue": "Vonný jedovatý jarní květ"
+  },
+  {
+   "number": 12,
+   "dir": "DOWN",
+   "row": 6,
+   "col": 1,
+   "answer": "KAPRADÍ",
+   "clue": "Výtrusná rostlina lesního podrostu"
+  },
+  {
+   "number": 13,
+   "dir": "ACROSS",
+   "row": 8,
+   "col": 3,
+   "answer": "KAŠTAN",
+   "clue": "Strom s pichlavými plody"
+  },
+  {
+   "number": 14,
+   "dir": "ACROSS",
+   "row": 10,
+   "col": 3,
+   "answer": "BOROVICE",
+   "clue": "Jehličnan s dlouhými jehlicemi"
+  },
+  {
+   "number": 15,
+   "dir": "ACROSS",
+   "row": 12,
+   "col": 0,
+   "answer": "ŽÍŽALA",
+   "clue": "Kypří půdu"
+  }
+ ],
+ "secret": {
+  "answer": "KVĚTEN",
+  "clue": "Lásky čas",
+  "cells": [
+   [
+    0,
+    7
+   ],
+   [
+    2,
+    5
+   ],
+   [
+    7,
+    12
+   ],
+   [
+    8,
+    6
+   ],
+   [
+    8,
+    10
+   ],
+   [
+    10,
+    12
+   ]
+  ]
+ }
+}

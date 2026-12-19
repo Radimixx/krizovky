@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 2×2 mřížka křížovky s písmenem Č -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#FFFFFCF5" android:pathData="M30,30h23v23h-23z" />
+    <path android:fillColor="#FF3A3129" android:pathData="M55,30h23v23h-23z" />
+    <path android:fillColor="#FFF2C14E" android:pathData="M30,55h23v23h-23z" />
+    <path android:fillColor="#FFFFFCF5" android:pathData="M55,55h23v23h-23z" />
+    <!-- Č -->
+    <path android:strokeColor="#FF2E261E" android:strokeWidth="3.2" android:strokeLineCap="round"
+        android:pathData="M48,40.5 A7.5,7.5 0 1,0 48,48.5" android:fillColor="#00000000" />
+    <path android:strokeColor="#FF2E261E" android:strokeWidth="2.2" android:strokeLineCap="round"
+        android:strokeLineJoin="round" android:fillColor="#00000000"
+        android:pathData="M38.5,32.5 L41.5,35 L44.5,32.5" />
+    <!-- tečka tajenky -->
+    <path android:strokeColor="#FF3C8D40" android:strokeWidth="2" android:fillColor="#00000000"
+        android:pathData="M74,74m-3,0a3,3 0 1,0 6,0a3,3 0 1,0 -6,0" />
+</vector>

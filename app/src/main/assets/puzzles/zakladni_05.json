@@ -1,0 +1,165 @@
+{
+ "id": "zakladni_05",
+ "pack": "zakladni",
+ "title": "Všední den",
+ "difficulty": "MEDIUM",
+ "width": 11,
+ "height": 11,
+ "rows": [
+  "#H#########",
+  "DRAK#P#PES#",
+  "#U##BRNO#Ů#",
+  "#Š###I#H#L#",
+  "#KALENDÁŘ#B",
+  "#A###C#D##O",
+  "###P#E#KAPR",
+  "POMLÁZKA##Ů",
+  "#K#Z#N####V",
+  "POMERANČ##K",
+  "###Ň######A"
+ ],
+ "clues": [
+  {
+   "number": 1,
+   "dir": "DOWN",
+   "row": 0,
+   "col": 1,
+   "answer": "HRUŠKA",
+   "clue": "Ovoce i tvar žárovky"
+  },
+  {
+   "number": 2,
+   "dir": "ACROSS",
+   "row": 1,
+   "col": 0,
+   "answer": "DRAK",
+   "clue": "Pohádková saň"
+  },
+  {
+   "number": 3,
+   "dir": "DOWN",
+   "row": 1,
+   "col": 5,
+   "answer": "PRINCEZNA",
+   "clue": "Královská dcera"
+  },
+  {
+   "number": 4,
+   "dir": "ACROSS",
+   "row": 1,
+   "col": 7,
+   "answer": "PES",
+   "clue": "Nejlepší přítel člověka"
+  },
+  {
+   "number": 4,
+   "dir": "DOWN",
+   "row": 1,
+   "col": 7,
+   "answer": "POHÁDKA",
+   "clue": "Příběh s dobrým koncem pro děti"
+  },
+  {
+   "number": 5,
+   "dir": "DOWN",
+   "row": 1,
+   "col": 9,
+   "answer": "SŮL",
+   "clue": "Bílé koření ze solných dolů"
+  },
+  {
+   "number": 6,
+   "dir": "ACROSS",
+   "row": 2,
+   "col": 4,
+   "answer": "BRNO",
+   "clue": "Moravská metropole"
+  },
+  {
+   "number": 7,
+   "dir": "ACROSS",
+   "row": 4,
+   "col": 1,
+   "answer": "KALENDÁŘ",
+   "clue": "Přehled dnů v roce"
+  },
+  {
+   "number": 8,
+   "dir": "DOWN",
+   "row": 4,
+   "col": 10,
+   "answer": "BORŮVKA",
+   "clue": "Modrá lesní plodina"
+  },
+  {
+   "number": 9,
+   "dir": "DOWN",
+   "row": 6,
+   "col": 3,
+   "answer": "PLZEŇ",
+   "clue": "Město piva a Škodovky"
+  },
+  {
+   "number": 10,
+   "dir": "ACROSS",
+   "row": 6,
+   "col": 7,
+   "answer": "KAPR",
+   "clue": "Ryba na vánočním stole"
+  },
+  {
+   "number": 11,
+   "dir": "ACROSS",
+   "row": 7,
+   "col": 0,
+   "answer": "POMLÁZKA",
+   "clue": "Spletené proutky na Velikonoce"
+  },
+  {
+   "number": 12,
+   "dir": "DOWN",
+   "row": 7,
+   "col": 1,
+   "answer": "OKO",
+   "clue": "Orgán zraku"
+  },
+  {
+   "number": 13,
+   "dir": "ACROSS",
+   "row": 9,
+   "col": 0,
+   "answer": "POMERANČ",
+   "clue": "Oranžový citrus"
+  }
+ ],
+ "secret": {
+  "answer": "OMÁČKA",
+  "clue": "Svíčková nebo koprová",
+  "cells": [
+   [
+    2,
+    7
+   ],
+   [
+    7,
+    2
+   ],
+   [
+    7,
+    4
+   ],
+   [
+    9,
+    7
+   ],
+   [
+    9,
+    10
+   ],
+   [
+    10,
+    10
+   ]
+  ]
+ }
+}

@@ -1,0 +1,66 @@
+name: Build APK
+
+on:
+  push:
+    branches:
+      - main
+    tags:
+      - "v*"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.11.1"
+
+      - name: Unit testy (data křížovek, herní logika, ukládání)
+        run: gradle testDebugUnitTest --no-daemon 2>&1 | tee -a build.log
+
+      - name: Build debug APK
+        run: gradle assembleDebug --no-daemon 2>&1 | tee -a build.log
+
+      - name: Projekt pro Android Studio (s Gradle wrapperem)
+        run: |
+          gradle wrapper --gradle-version 8.11.1 --no-daemon
+          zip -rq krizovky-android-studio.zip . -x "*/build/*" -x ".gradle/*" -x ".git/*" -x "build.log" -x "*.apk"
+
+      - name: Rename outputs
+        run: cp app/build/outputs/apk/debug/app-debug.apk krizovky.apk
+
+      - name: Publish GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ github.ref_type == 'tag' && github.ref_name || format('build-{0}', github.run_number) }}
+          name: České křížovky ${{ github.ref_type == 'tag' && github.ref_name || format('build {0}', github.run_number) }}
+          files: |
+            krizovky.apk
+            krizovky-android-studio.zip
+          make_latest: "true"
+
+      - name: Nahlásit chybu buildu
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          {
+            echo '```'
+            grep -E '^e: |error:|FAILED|What went wrong|expected:|AssertionError|Exception' build.log | head -n 120 || true
+            echo '---- tail ----'
+            tail -n 120 build.log || true
+            echo '```'
+          } > report.md
+          gh issue create --title "Build #${{ github.run_number }} selhal" --body-file report.md

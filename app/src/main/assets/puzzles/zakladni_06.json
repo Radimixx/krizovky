@@ -1,0 +1,165 @@
+{
+ "id": "zakladni_06",
+ "pack": "zakladni",
+ "title": "Pestrý mix",
+ "difficulty": "MEDIUM",
+ "width": 11,
+ "height": 11,
+ "rows": [
+  "OPERA###P#T",
+  "#O###S##R#R",
+  "#T##KVĚTINA",
+  "#O###Í##N#M",
+  "#KOLÁČ##C#V",
+  "Č#S##KOMETA",
+  "AUTO#O##Z#J",
+  "J#R##V##N##",
+  "#POMLÁZKA##",
+  "##V#E######",
+  "####SNĚŽKA#"
+ ],
+ "clues": [
+  {
+   "number": 1,
+   "dir": "ACROSS",
+   "row": 0,
+   "col": 0,
+   "answer": "OPERA",
+   "clue": "Hudebně dramatické dílo"
+  },
+  {
+   "number": 2,
+   "dir": "DOWN",
+   "row": 0,
+   "col": 1,
+   "answer": "POTOK",
+   "clue": "Malý vodní tok"
+  },
+  {
+   "number": 3,
+   "dir": "DOWN",
+   "row": 0,
+   "col": 8,
+   "answer": "PRINCEZNA",
+   "clue": "Královská dcera"
+  },
+  {
+   "number": 4,
+   "dir": "DOWN",
+   "row": 0,
+   "col": 10,
+   "answer": "TRAMVAJ",
+   "clue": "Městská kolejová doprava"
+  },
+  {
+   "number": 5,
+   "dir": "DOWN",
+   "row": 1,
+   "col": 5,
+   "answer": "SVÍČKOVÁ",
+   "clue": "Omáčka se šlehačkou a brusinkami"
+  },
+  {
+   "number": 6,
+   "dir": "ACROSS",
+   "row": 2,
+   "col": 4,
+   "answer": "KVĚTINA",
+   "clue": "Růže nebo tulipán"
+  },
+  {
+   "number": 7,
+   "dir": "ACROSS",
+   "row": 4,
+   "col": 1,
+   "answer": "KOLÁČ",
+   "clue": "Sladké pečivo s náplní"
+  },
+  {
+   "number": 8,
+   "dir": "DOWN",
+   "row": 4,
+   "col": 2,
+   "answer": "OSTROV",
+   "clue": "Pevnina obklopená vodou"
+  },
+  {
+   "number": 9,
+   "dir": "DOWN",
+   "row": 5,
+   "col": 0,
+   "answer": "ČAJ",
+   "clue": "Nápoj z lístků, třeba heřmánkový"
+  },
+  {
+   "number": 10,
+   "dir": "ACROSS",
+   "row": 5,
+   "col": 5,
+   "answer": "KOMETA",
+   "clue": "Vlasatice"
+  },
+  {
+   "number": 11,
+   "dir": "ACROSS",
+   "row": 6,
+   "col": 0,
+   "answer": "AUTO",
+   "clue": "Osobní vůz"
+  },
+  {
+   "number": 12,
+   "dir": "ACROSS",
+   "row": 8,
+   "col": 1,
+   "answer": "POMLÁZKA",
+   "clue": "Spletené proutky na Velikonoce"
+  },
+  {
+   "number": 13,
+   "dir": "DOWN",
+   "row": 8,
+   "col": 4,
+   "answer": "LES",
+   "clue": "Mnoho stromů pohromadě"
+  },
+  {
+   "number": 14,
+   "dir": "ACROSS",
+   "row": 10,
+   "col": 4,
+   "answer": "SNĚŽKA",
+   "clue": "Nejvyšší hora Česka"
+  }
+ ],
+ "secret": {
+  "answer": "KOUZLA",
+  "clue": "Čáry máry",
+  "cells": [
+   [
+    2,
+    4
+   ],
+   [
+    3,
+    1
+   ],
+   [
+    6,
+    1
+   ],
+   [
+    6,
+    8
+   ],
+   [
+    8,
+    4
+   ],
+   [
+    8,
+    8
+   ]
+  ]
+ }
+}

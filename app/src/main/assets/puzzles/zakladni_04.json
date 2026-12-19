@@ -1,0 +1,169 @@
+{
+ "id": "zakladni_04",
+ "pack": "zakladni",
+ "title": "Cestou necestou",
+ "difficulty": "MEDIUM",
+ "width": 11,
+ "height": 11,
+ "rows": [
+  "#######PES#",
+  "#####P#O##Č",
+  "###STROM##A",
+  "###Ů#I#L##R",
+  "#KALENDÁŘ#O",
+  "#V###C#Z##D",
+  "#Ě##JESKYNĚ",
+  "#T#L#Z#A##J",
+  "ZIMA#N##N##",
+  "#N#BRAMBORY",
+  "#A#E####S##"
+ ],
+ "clues": [
+  {
+   "number": 1,
+   "dir": "ACROSS",
+   "row": 0,
+   "col": 7,
+   "answer": "PES",
+   "clue": "Nejlepší přítel člověka"
+  },
+  {
+   "number": 1,
+   "dir": "DOWN",
+   "row": 0,
+   "col": 7,
+   "answer": "POMLÁZKA",
+   "clue": "Spletené proutky na Velikonoce"
+  },
+  {
+   "number": 2,
+   "dir": "DOWN",
+   "row": 1,
+   "col": 5,
+   "answer": "PRINCEZNA",
+   "clue": "Královská dcera"
+  },
+  {
+   "number": 3,
+   "dir": "DOWN",
+   "row": 1,
+   "col": 10,
+   "answer": "ČARODĚJ",
+   "clue": "Kouzelník"
+  },
+  {
+   "number": 4,
+   "dir": "ACROSS",
+   "row": 2,
+   "col": 3,
+   "answer": "STROM",
+   "clue": "Dub, buk nebo smrk"
+  },
+  {
+   "number": 4,
+   "dir": "DOWN",
+   "row": 2,
+   "col": 3,
+   "answer": "SŮL",
+   "clue": "Bílé koření ze solných dolů"
+  },
+  {
+   "number": 5,
+   "dir": "ACROSS",
+   "row": 4,
+   "col": 1,
+   "answer": "KALENDÁŘ",
+   "clue": "Přehled dnů v roce"
+  },
+  {
+   "number": 5,
+   "dir": "DOWN",
+   "row": 4,
+   "col": 1,
+   "answer": "KVĚTINA",
+   "clue": "Růže nebo tulipán"
+  },
+  {
+   "number": 6,
+   "dir": "ACROSS",
+   "row": 6,
+   "col": 4,
+   "answer": "JESKYNĚ",
+   "clue": "Podzemní dutina"
+  },
+  {
+   "number": 7,
+   "dir": "DOWN",
+   "row": 7,
+   "col": 3,
+   "answer": "LABE",
+   "clue": "Řeka protékající Děčínem"
+  },
+  {
+   "number": 8,
+   "dir": "ACROSS",
+   "row": 8,
+   "col": 0,
+   "answer": "ZIMA",
+   "clue": "Nejchladnější roční období"
+  },
+  {
+   "number": 9,
+   "dir": "DOWN",
+   "row": 8,
+   "col": 8,
+   "answer": "NOS",
+   "clue": "Orgán čichu"
+  },
+  {
+   "number": 10,
+   "dir": "ACROSS",
+   "row": 9,
+   "col": 3,
+   "answer": "BRAMBORY",
+   "clue": "Hlíznatá příloha"
+  }
+ ],
+ "secret": {
+  "answer": "PRÁZDNINY",
+  "clue": "Dva měsíce bez školy",
+  "cells": [
+   [
+    0,
+    7
+   ],
+   [
+    2,
+    5
+   ],
+   [
+    4,
+    7
+   ],
+   [
+    5,
+    7
+   ],
+   [
+    5,
+    10
+   ],
+   [
+    6,
+    9
+   ],
+   [
+    8,
+    1
+   ],
+   [
+    8,
+    5
+   ],
+   [
+    9,
+    10
+   ]
+  ]
+ }
+}

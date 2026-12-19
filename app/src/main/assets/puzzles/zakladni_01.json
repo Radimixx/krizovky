@@ -1,0 +1,131 @@
+{
+ "id": "zakladni_01",
+ "pack": "zakladni",
+ "title": "Rozcvička",
+ "difficulty": "EASY",
+ "width": 9,
+ "height": 9,
+ "rows": [
+  "D####OHEŇ",
+  "É#T###R##",
+  "ŠVESTKA##",
+  "Ť#L##V###",
+  "#MEDVĚD#Z",
+  "##F##T##A",
+  "#PODZIM#J",
+  "##N##N##Í",
+  "####TANEC"
+ ],
+ "clues": [
+  {
+   "number": 1,
+   "dir": "DOWN",
+   "row": 0,
+   "col": 0,
+   "answer": "DÉŠŤ",
+   "clue": "Voda padající z mraků"
+  },
+  {
+   "number": 2,
+   "dir": "ACROSS",
+   "row": 0,
+   "col": 5,
+   "answer": "OHEŇ",
+   "clue": "Hoří v krbu"
+  },
+  {
+   "number": 3,
+   "dir": "DOWN",
+   "row": 0,
+   "col": 6,
+   "answer": "HRA",
+   "clue": "Zábavná činnost, třeba šachy"
+  },
+  {
+   "number": 4,
+   "dir": "DOWN",
+   "row": 1,
+   "col": 2,
+   "answer": "TELEFON",
+   "clue": "Přístroj k volání"
+  },
+  {
+   "number": 5,
+   "dir": "ACROSS",
+   "row": 2,
+   "col": 0,
+   "answer": "ŠVESTKA",
+   "clue": "Modré ovoce na povidla"
+  },
+  {
+   "number": 6,
+   "dir": "DOWN",
+   "row": 2,
+   "col": 5,
+   "answer": "KVĚTINA",
+   "clue": "Růže nebo tulipán"
+  },
+  {
+   "number": 7,
+   "dir": "ACROSS",
+   "row": 4,
+   "col": 1,
+   "answer": "MEDVĚD",
+   "clue": "Velká chlupatá šelma, má rád med"
+  },
+  {
+   "number": 8,
+   "dir": "DOWN",
+   "row": 4,
+   "col": 8,
+   "answer": "ZAJÍC",
+   "clue": "Ušák z pole"
+  },
+  {
+   "number": 9,
+   "dir": "ACROSS",
+   "row": 6,
+   "col": 1,
+   "answer": "PODZIM",
+   "clue": "Roční období padajícího listí"
+  },
+  {
+   "number": 10,
+   "dir": "ACROSS",
+   "row": 8,
+   "col": 4,
+   "answer": "TANEC",
+   "clue": "Pohyb v rytmu hudby"
+  }
+ ],
+ "secret": {
+  "answer": "RODINA",
+  "clue": "Máma, táta a děti",
+  "cells": [
+   [
+    1,
+    6
+   ],
+   [
+    6,
+    2
+   ],
+   [
+    6,
+    3
+   ],
+   [
+    6,
+    5
+   ],
+   [
+    7,
+    2
+   ],
+   [
+    8,
+    5
+   ]
+  ]
+ }
+}

@@ -1,0 +1,167 @@
+{
+ "id": "cesko_02",
+ "pack": "cesko",
+ "title": "Pověsti a pohádky",
+ "difficulty": "MEDIUM",
+ "width": 13,
+ "height": 13,
+ "rows": [
+  "#####SVÍČKOVÁ",
+  "####F#####H##",
+  "####E#P###ŘÍP",
+  "###KRKONOŠE##",
+  "####D#M##V#S#",
+  "J##KARLŠTEJN#",
+  "E##R##Á##J#Ě#",
+  "Ž##A##Z##K#Ž#",
+  "I##K##K####K#",
+  "BRNO#HASTRMAN",
+  "A##N#########",
+  "BEROUNKA#####",
+  "A##Š#########"
+ ],
+ "clues": [
+  {
+   "number": 1,
+   "dir": "ACROSS",
+   "row": 0,
+   "col": 5,
+   "answer": "SVÍČKOVÁ",
+   "clue": "Omáčka se šlehačkou a brusinkami"
+  },
+  {
+   "number": 2,
+   "dir": "DOWN",
+   "row": 0,
+   "col": 10,
+   "answer": "OHŘE",
+   "clue": "Řeka tekoucí Karlovými Vary"
+  },
+  {
+   "number": 3,
+   "dir": "DOWN",
+   "row": 1,
+   "col": 4,
+   "answer": "FERDA",
+   "clue": "Mravenec práce všeho druhu"
+  },
+  {
+   "number": 4,
+   "dir": "DOWN",
+   "row": 2,
+   "col": 6,
+   "answer": "POMLÁZKA",
+   "clue": "Spletené proutky na Velikonoce"
+  },
+  {
+   "number": 5,
+   "dir": "ACROSS",
+   "row": 2,
+   "col": 10,
+   "answer": "ŘÍP",
+   "clue": "Hora, na kterou vystoupil praotec Čech"
+  },
+  {
+   "number": 6,
+   "dir": "ACROSS",
+   "row": 3,
+   "col": 3,
+   "answer": "KRKONOŠE",
+   "clue": "Pohoří s Krakonošem"
+  },
+  {
+   "number": 7,
+   "dir": "DOWN",
+   "row": 3,
+   "col": 9,
+   "answer": "ŠVEJK",
+   "clue": "Dobrý voják z Haškova románu"
+  },
+  {
+   "number": 8,
+   "dir": "DOWN",
+   "row": 4,
+   "col": 11,
+   "answer": "SNĚŽKA",
+   "clue": "Nejvyšší hora Česka"
+  },
+  {
+   "number": 9,
+   "dir": "DOWN",
+   "row": 5,
+   "col": 0,
+   "answer": "JEŽIBABA",
+   "clue": "Čarodějnice z perníkové chaloupky"
+  },
+  {
+   "number": 10,
+   "dir": "ACROSS",
+   "row": 5,
+   "col": 3,
+   "answer": "KARLŠTEJN",
+   "clue": "Hrad pro korunovační klenoty"
+  },
+  {
+   "number": 10,
+   "dir": "DOWN",
+   "row": 5,
+   "col": 3,
+   "answer": "KRAKONOŠ",
+   "clue": "Duch Krkonoš"
+  },
+  {
+   "number": 11,
+   "dir": "ACROSS",
+   "row": 9,
+   "col": 0,
+   "answer": "BRNO",
+   "clue": "Moravská metropole"
+  },
+  {
+   "number": 12,
+   "dir": "ACROSS",
+   "row": 9,
+   "col": 5,
+   "answer": "HASTRMAN",
+   "clue": "Jiný název pro vodníka"
+  },
+  {
+   "number": 13,
+   "dir": "ACROSS",
+   "row": 11,
+   "col": 0,
+   "answer": "BEROUNKA",
+   "clue": "Řeka tekoucí Berounem"
+  }
+ ],
+ "secret": {
+  "answer": "POVĚST",
+  "clue": "Lidové vyprávění o minulosti",
+  "cells": [
+   [
+    2,
+    6
+   ],
+   [
+    3,
+    6
+   ],
+   [
+    4,
+    9
+   ],
+   [
+    6,
+    11
+   ],
+   [
+    9,
+    7
+   ],
+   [
+    9,
+    8
+   ]
+  ]
+ }
+}

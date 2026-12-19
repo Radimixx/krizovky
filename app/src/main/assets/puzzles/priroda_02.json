@@ -1,0 +1,165 @@
+{
+ "id": "priroda_02",
+ "pack": "priroda",
+ "title": "Ptáci a hmyz",
+ "difficulty": "MEDIUM",
+ "width": 11,
+ "height": 11,
+ "rows": [
+  "##########V",
+  "###Č##SOKOL",
+  "###Á#J##O#K",
+  "#KOPRETINA#",
+  "#O###Z##V#L",
+  "#SNĚŽENKA#E",
+  "H####V##LOS",
+  "U####E##I##",
+  "SLEPICE#N##",
+  "A#######KŮŇ",
+  "#JEŠTĚRKA##"
+ ],
+ "clues": [
+  {
+   "number": 1,
+   "dir": "DOWN",
+   "row": 0,
+   "col": 10,
+   "answer": "VLK",
+   "clue": "Šelma, která vyje na měsíc"
+  },
+  {
+   "number": 2,
+   "dir": "DOWN",
+   "row": 1,
+   "col": 3,
+   "answer": "ČÁP",
+   "clue": "Pták, který podle pověsti nosí děti"
+  },
+  {
+   "number": 3,
+   "dir": "ACROSS",
+   "row": 1,
+   "col": 6,
+   "answer": "SOKOL",
+   "clue": "Nejrychlejší dravec"
+  },
+  {
+   "number": 4,
+   "dir": "DOWN",
+   "row": 1,
+   "col": 8,
+   "answer": "KONVALINKA",
+   "clue": "Vonný jedovatý jarní květ"
+  },
+  {
+   "number": 5,
+   "dir": "DOWN",
+   "row": 2,
+   "col": 5,
+   "answer": "JEZEVEC",
+   "clue": "Šelma s pruhovanou hlavou"
+  },
+  {
+   "number": 6,
+   "dir": "ACROSS",
+   "row": 3,
+   "col": 1,
+   "answer": "KOPRETINA",
+   "clue": "Bílá luční květina se žlutým středem"
+  },
+  {
+   "number": 6,
+   "dir": "DOWN",
+   "row": 3,
+   "col": 1,
+   "answer": "KOS",
+   "clue": "Černý zpěvný pták se žlutým zobákem"
+  },
+  {
+   "number": 7,
+   "dir": "DOWN",
+   "row": 4,
+   "col": 10,
+   "answer": "LES",
+   "clue": "Mnoho stromů pohromadě"
+  },
+  {
+   "number": 8,
+   "dir": "ACROSS",
+   "row": 5,
+   "col": 1,
+   "answer": "SNĚŽENKA",
+   "clue": "Bílý jarní květ ze sněhu"
+  },
+  {
+   "number": 9,
+   "dir": "DOWN",
+   "row": 6,
+   "col": 0,
+   "answer": "HUSA",
+   "clue": "Pták na svatomartinské pečeni"
+  },
+  {
+   "number": 10,
+   "dir": "ACROSS",
+   "row": 6,
+   "col": 8,
+   "answer": "LOS",
+   "clue": "Největší jelenovitý savec"
+  },
+  {
+   "number": 11,
+   "dir": "ACROSS",
+   "row": 8,
+   "col": 0,
+   "answer": "SLEPICE",
+   "clue": "Snáší vejce"
+  },
+  {
+   "number": 12,
+   "dir": "ACROSS",
+   "row": 9,
+   "col": 8,
+   "answer": "KŮŇ",
+   "clue": "Zvíře, na kterém se jezdí"
+  },
+  {
+   "number": 13,
+   "dir": "ACROSS",
+   "row": 10,
+   "col": 1,
+   "answer": "JEŠTĚRKA",
+   "clue": "Malý plaz, ztrácí ocas"
+  }
+ ],
+ "secret": {
+  "answer": "TALENT",
+  "clue": "Vrozené nadání",
+  "cells": [
+   [
+    3,
+    6
+   ],
+   [
+    3,
+    9
+   ],
+   [
+    4,
+    10
+   ],
+   [
+    5,
+    10
+   ],
+   [
+    8,
+    8
+   ],
+   [
+    10,
+    4
+   ]
+  ]
+ }
+}

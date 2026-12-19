@@ -1,0 +1,123 @@
+{
+ "id": "zakladni_02",
+ "pack": "zakladni",
+ "title": "Pro začátečníky",
+ "difficulty": "EASY",
+ "width": 9,
+ "height": 9,
+ "rows": [
+  "P########",
+  "E####B###",
+  "SESTRA###",
+  "##O##B#J#",
+  "#KVĚTINA#",
+  "U#A##Č#B#",
+  "C####KOLO",
+  "HVĚZDA#K#",
+  "O#####LOĎ"
+ ],
+ "clues": [
+  {
+   "number": 1,
+   "dir": "DOWN",
+   "row": 0,
+   "col": 0,
+   "answer": "PES",
+   "clue": "Nejlepší přítel člověka"
+  },
+  {
+   "number": 2,
+   "dir": "DOWN",
+   "row": 1,
+   "col": 5,
+   "answer": "BABIČKA",
+   "clue": "Matka jednoho z rodičů"
+  },
+  {
+   "number": 3,
+   "dir": "ACROSS",
+   "row": 2,
+   "col": 0,
+   "answer": "SESTRA",
+   "clue": "Dcera stejných rodičů"
+  },
+  {
+   "number": 4,
+   "dir": "DOWN",
+   "row": 2,
+   "col": 2,
+   "answer": "SOVA",
+   "clue": "Noční pták s velkýma očima"
+  },
+  {
+   "number": 5,
+   "dir": "DOWN",
+   "row": 3,
+   "col": 7,
+   "answer": "JABLKO",
+   "clue": "Ovoce, které nepadá daleko od stromu"
+  },
+  {
+   "number": 6,
+   "dir": "ACROSS",
+   "row": 4,
+   "col": 1,
+   "answer": "KVĚTINA",
+   "clue": "Růže nebo tulipán"
+  },
+  {
+   "number": 7,
+   "dir": "DOWN",
+   "row": 5,
+   "col": 0,
+   "answer": "UCHO",
+   "clue": "Orgán sluchu"
+  },
+  {
+   "number": 8,
+   "dir": "ACROSS",
+   "row": 6,
+   "col": 5,
+   "answer": "KOLO",
+   "clue": "Dopravní prostředek na šlapání"
+  },
+  {
+   "number": 9,
+   "dir": "ACROSS",
+   "row": 7,
+   "col": 0,
+   "answer": "HVĚZDA",
+   "clue": "Svítí v noci na obloze"
+  },
+  {
+   "number": 10,
+   "dir": "ACROSS",
+   "row": 8,
+   "col": 6,
+   "answer": "LOĎ",
+   "clue": "Plavidlo"
+  }
+ ],
+ "secret": {
+  "answer": "OBĚD",
+  "clue": "Polední jídlo",
+  "cells": [
+   [
+    3,
+    2
+   ],
+   [
+    3,
+    5
+   ],
+   [
+    7,
+    2
+   ],
+   [
+    7,
+    4
+   ]
+  ]
+ }
+}

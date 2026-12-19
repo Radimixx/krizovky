@@ -1,0 +1,135 @@
+{
+ "id": "zakladni_03",
+ "pack": "zakladni",
+ "title": "Lehká pohoda",
+ "difficulty": "EASY",
+ "width": 9,
+ "height": 9,
+ "rows": [
+  "##ŠVESTKA",
+  "#####L#O#",
+  "#VEJCE#Č#",
+  "#L###P#K#",
+  "#KVĚTINA#",
+  "##Í##C###",
+  "##TELEFON",
+  "SÝR#####O",
+  "######LES"
+ ],
+ "clues": [
+  {
+   "number": 1,
+   "dir": "ACROSS",
+   "row": 0,
+   "col": 2,
+   "answer": "ŠVESTKA",
+   "clue": "Modré ovoce na povidla"
+  },
+  {
+   "number": 2,
+   "dir": "DOWN",
+   "row": 0,
+   "col": 5,
+   "answer": "SLEPICE",
+   "clue": "Snáší vejce"
+  },
+  {
+   "number": 3,
+   "dir": "DOWN",
+   "row": 0,
+   "col": 7,
+   "answer": "KOČKA",
+   "clue": "Domácí mazlíček, který mňouká"
+  },
+  {
+   "number": 4,
+   "dir": "ACROSS",
+   "row": 2,
+   "col": 1,
+   "answer": "VEJCE",
+   "clue": "Snáší ho slepice"
+  },
+  {
+   "number": 4,
+   "dir": "DOWN",
+   "row": 2,
+   "col": 1,
+   "answer": "VLK",
+   "clue": "Šelma, která vyje na měsíc"
+  },
+  {
+   "number": 5,
+   "dir": "ACROSS",
+   "row": 4,
+   "col": 1,
+   "answer": "KVĚTINA",
+   "clue": "Růže nebo tulipán"
+  },
+  {
+   "number": 6,
+   "dir": "DOWN",
+   "row": 4,
+   "col": 2,
+   "answer": "VÍTR",
+   "clue": "Proudění vzduchu"
+  },
+  {
+   "number": 7,
+   "dir": "ACROSS",
+   "row": 6,
+   "col": 2,
+   "answer": "TELEFON",
+   "clue": "Přístroj k volání"
+  },
+  {
+   "number": 8,
+   "dir": "DOWN",
+   "row": 6,
+   "col": 8,
+   "answer": "NOS",
+   "clue": "Orgán čichu"
+  },
+  {
+   "number": 9,
+   "dir": "ACROSS",
+   "row": 7,
+   "col": 0,
+   "answer": "SÝR",
+   "clue": "Ementál nebo eidam"
+  },
+  {
+   "number": 10,
+   "dir": "ACROSS",
+   "row": 8,
+   "col": 6,
+   "answer": "LES",
+   "clue": "Mnoho stromů pohromadě"
+  }
+ ],
+ "secret": {
+  "answer": "TEPLO",
+  "clue": "Opak chladu",
+  "cells": [
+   [
+    0,
+    6
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    3,
+    5
+   ],
+   [
+    6,
+    4
+   ],
+   [
+    6,
+    7
+   ]
+  ]
+ }
+}

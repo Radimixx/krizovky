@@ -1,0 +1,169 @@
+{
+ "id": "zakladni_07",
+ "pack": "zakladni",
+ "title": "Město a vesnice",
+ "difficulty": "MEDIUM",
+ "width": 11,
+ "height": 11,
+ "rows": [
+  "OPERA#####S",
+  "#O###KOSTEL",
+  "#Š###A#V##U",
+  "#TRDELNÍK#N",
+  "#A###E#Č##C",
+  "#####N#K##E",
+  "#DIVADLO#R#",
+  "O####Á#VLAK",
+  "KUCHAŘ#Á#J#",
+  "N########Č#",
+  "OSTROV##LES"
+ ],
+ "clues": [
+  {
+   "number": 1,
+   "dir": "ACROSS",
+   "row": 0,
+   "col": 0,
+   "answer": "OPERA",
+   "clue": "Hudebně dramatické dílo"
+  },
+  {
+   "number": 2,
+   "dir": "DOWN",
+   "row": 0,
+   "col": 1,
+   "answer": "POŠTA",
+   "clue": "Doručuje dopisy"
+  },
+  {
+   "number": 3,
+   "dir": "DOWN",
+   "row": 0,
+   "col": 10,
+   "answer": "SLUNCE",
+   "clue": "Hvězda naší soustavy"
+  },
+  {
+   "number": 4,
+   "dir": "ACROSS",
+   "row": 1,
+   "col": 5,
+   "answer": "KOSTEL",
+   "clue": "Svatostánek s věží"
+  },
+  {
+   "number": 4,
+   "dir": "DOWN",
+   "row": 1,
+   "col": 5,
+   "answer": "KALENDÁŘ",
+   "clue": "Přehled dnů v roce"
+  },
+  {
+   "number": 5,
+   "dir": "DOWN",
+   "row": 1,
+   "col": 7,
+   "answer": "SVÍČKOVÁ",
+   "clue": "Omáčka se šlehačkou a brusinkami"
+  },
+  {
+   "number": 6,
+   "dir": "ACROSS",
+   "row": 3,
+   "col": 1,
+   "answer": "TRDELNÍK",
+   "clue": "Točené pečivo z trhů"
+  },
+  {
+   "number": 7,
+   "dir": "ACROSS",
+   "row": 6,
+   "col": 1,
+   "answer": "DIVADLO",
+   "clue": "Budova s jevištěm"
+  },
+  {
+   "number": 8,
+   "dir": "DOWN",
+   "row": 6,
+   "col": 9,
+   "answer": "RAJČE",
+   "clue": "Červená zelenina"
+  },
+  {
+   "number": 9,
+   "dir": "DOWN",
+   "row": 7,
+   "col": 0,
+   "answer": "OKNO",
+   "clue": "Skleněný otvor ve zdi"
+  },
+  {
+   "number": 10,
+   "dir": "ACROSS",
+   "row": 7,
+   "col": 7,
+   "answer": "VLAK",
+   "clue": "Jezdí po kolejích"
+  },
+  {
+   "number": 11,
+   "dir": "ACROSS",
+   "row": 8,
+   "col": 0,
+   "answer": "KUCHAŘ",
+   "clue": "Vaří v restauraci"
+  },
+  {
+   "number": 12,
+   "dir": "ACROSS",
+   "row": 10,
+   "col": 0,
+   "answer": "OSTROV",
+   "clue": "Pevnina obklopená vodou"
+  },
+  {
+   "number": 13,
+   "dir": "ACROSS",
+   "row": 10,
+   "col": 8,
+   "answer": "LES",
+   "clue": "Mnoho stromů pohromadě"
+  }
+ ],
+ "secret": {
+  "answer": "RADNICE",
+  "clue": "Sídlo starosty",
+  "cells": [
+   [
+    0,
+    3
+   ],
+   [
+    2,
+    5
+   ],
+   [
+    3,
+    3
+   ],
+   [
+    5,
+    5
+   ],
+   [
+    6,
+    2
+   ],
+   [
+    8,
+    2
+   ],
+   [
+    10,
+    9
+   ]
+  ]
+ }
+}

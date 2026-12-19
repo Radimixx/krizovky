@@ -1,0 +1,165 @@
+{
+ "id": "priroda_01",
+ "pack": "priroda",
+ "title": "V lese",
+ "difficulty": "MEDIUM",
+ "width": 11,
+ "height": 11,
+ "rows": [
+  "JELEN######",
+  "A#I##M##KOS",
+  "V#Š##R##O##",
+  "O#E#KACHNA#",
+  "R#J##V##V##",
+  "#SNĚŽENKA##",
+  "##Í##N##LES",
+  "BUK##E##I##",
+  "###MECH#N##",
+  "###Y####KŮŇ",
+  "#JEŠTĚRKA##"
+ ],
+ "clues": [
+  {
+   "number": 1,
+   "dir": "ACROSS",
+   "row": 0,
+   "col": 0,
+   "answer": "JELEN",
+   "clue": "Lesní zvíře s parožím"
+  },
+  {
+   "number": 1,
+   "dir": "DOWN",
+   "row": 0,
+   "col": 0,
+   "answer": "JAVOR",
+   "clue": "Strom na kanadské vlajce"
+  },
+  {
+   "number": 2,
+   "dir": "DOWN",
+   "row": 0,
+   "col": 2,
+   "answer": "LIŠEJNÍK",
+   "clue": "Soužití houby a řasy"
+  },
+  {
+   "number": 3,
+   "dir": "DOWN",
+   "row": 1,
+   "col": 5,
+   "answer": "MRAVENEC",
+   "clue": "Pilný hmyz z mraveniště"
+  },
+  {
+   "number": 4,
+   "dir": "ACROSS",
+   "row": 1,
+   "col": 8,
+   "answer": "KOS",
+   "clue": "Černý zpěvný pták se žlutým zobákem"
+  },
+  {
+   "number": 4,
+   "dir": "DOWN",
+   "row": 1,
+   "col": 8,
+   "answer": "KONVALINKA",
+   "clue": "Vonný jedovatý jarní květ"
+  },
+  {
+   "number": 5,
+   "dir": "ACROSS",
+   "row": 3,
+   "col": 4,
+   "answer": "KACHNA",
+   "clue": "Vodní pták, který kváká"
+  },
+  {
+   "number": 6,
+   "dir": "ACROSS",
+   "row": 5,
+   "col": 1,
+   "answer": "SNĚŽENKA",
+   "clue": "Bílý jarní květ ze sněhu"
+  },
+  {
+   "number": 7,
+   "dir": "ACROSS",
+   "row": 6,
+   "col": 8,
+   "answer": "LES",
+   "clue": "Mnoho stromů pohromadě"
+  },
+  {
+   "number": 8,
+   "dir": "ACROSS",
+   "row": 7,
+   "col": 0,
+   "answer": "BUK",
+   "clue": "Strom s bukvicemi"
+  },
+  {
+   "number": 9,
+   "dir": "ACROSS",
+   "row": 8,
+   "col": 3,
+   "answer": "MECH",
+   "clue": "Zelený polštář na kamenech"
+  },
+  {
+   "number": 9,
+   "dir": "DOWN",
+   "row": 8,
+   "col": 3,
+   "answer": "MYŠ",
+   "clue": "Malý hlodavec i počítačové zařízení"
+  },
+  {
+   "number": 10,
+   "dir": "ACROSS",
+   "row": 9,
+   "col": 8,
+   "answer": "KŮŇ",
+   "clue": "Zvíře, na kterém se jezdí"
+  },
+  {
+   "number": 11,
+   "dir": "ACROSS",
+   "row": 10,
+   "col": 1,
+   "answer": "JEŠTĚRKA",
+   "clue": "Malý plaz, ztrácí ocas"
+  }
+ ],
+ "secret": {
+  "answer": "LESNÍK",
+  "clue": "Pečuje o les",
+  "cells": [
+   [
+    0,
+    2
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    5,
+    1
+   ],
+   [
+    5,
+    6
+   ],
+   [
+    6,
+    2
+   ],
+   [
+    9,
+    8
+   ]
+  ]
+ }
+}

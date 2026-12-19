@@ -1,0 +1,47 @@
+{
+ "packs": [
+  {
+   "id": "zakladni",
+   "title": "Základní balíček",
+   "description": "10 křížovek od snadných po těžké",
+   "priceCoins": 0,
+   "priceGems": 0,
+   "puzzles": [
+    "zakladni_01.json",
+    "zakladni_02.json",
+    "zakladni_03.json",
+    "zakladni_04.json",
+    "zakladni_05.json",
+    "zakladni_06.json",
+    "zakladni_07.json",
+    "zakladni_08.json",
+    "zakladni_09.json",
+    "zakladni_10.json"
+   ]
+  },
+  {
+   "id": "priroda",
+   "title": "Příroda a zvířata",
+   "description": "Les, ptáci, stromy a květiny",
+   "priceCoins": 300,
+   "priceGems": 0,
+   "puzzles": [
+    "priroda_01.json",
+    "priroda_02.json",
+    "priroda_03.json"
+   ]
+  },
+  {
+   "id": "cesko",
+   "title": "Česko a pověsti",
+   "description": "Hory, řeky, pověsti a slavní Češi",
+   "priceCoins": 500,
+   "priceGems": 5,
+   "puzzles": [
+    "cesko_01.json",
+    "cesko_02.json",
+    "cesko_03.json"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,203 @@
+{
+ "id": "zakladni_08",
+ "pack": "zakladni",
+ "title": "Věda a svět",
+ "difficulty": "HARD",
+ "width": 13,
+ "height": 13,
+ "rows": [
+  "KOMPAS#######",
+  "###R###BALADA",
+  "#ANALÝZA###I#",
+  "###H###R#K#V#",
+  "##PARABOLA#A#",
+  "####O##K#R#D#",
+  "##METAFORA#L#",
+  "##O#U#R##V#O#",
+  "#PRINCEZNA##L",
+  "##A#D#S##N##É",
+  "##V#A#K#ČAPEK",
+  "DRAK##A#####A",
+  "#######KUCHAŘ"
+ ],
+ "clues": [
+  {
+   "number": 1,
+   "dir": "ACROSS",
+   "row": 0,
+   "col": 0,
+   "answer": "KOMPAS",
+   "clue": "Ukazuje sever"
+  },
+  {
+   "number": 2,
+   "dir": "DOWN",
+   "row": 0,
+   "col": 3,
+   "answer": "PRAHA",
+   "clue": "Hlavní město Česka"
+  },
+  {
+   "number": 3,
+   "dir": "ACROSS",
+   "row": 1,
+   "col": 7,
+   "answer": "BALADA",
+   "clue": "Pochmurná lyricko-epická báseň"
+  },
+  {
+   "number": 3,
+   "dir": "DOWN",
+   "row": 1,
+   "col": 7,
+   "answer": "BAROKO",
+   "clue": "Sloh bohaté výzdoby a kopulí"
+  },
+  {
+   "number": 4,
+   "dir": "DOWN",
+   "row": 1,
+   "col": 11,
+   "answer": "DIVADLO",
+   "clue": "Budova s jevištěm"
+  },
+  {
+   "number": 5,
+   "dir": "ACROSS",
+   "row": 2,
+   "col": 1,
+   "answer": "ANALÝZA",
+   "clue": "Rozbor"
+  },
+  {
+   "number": 6,
+   "dir": "DOWN",
+   "row": 3,
+   "col": 9,
+   "answer": "KARAVANA",
+   "clue": "Výprava velbloudů pouští"
+  },
+  {
+   "number": 7,
+   "dir": "ACROSS",
+   "row": 4,
+   "col": 2,
+   "answer": "PARABOLA",
+   "clue": "Graf kvadratické funkce"
+  },
+  {
+   "number": 8,
+   "dir": "DOWN",
+   "row": 4,
+   "col": 4,
+   "answer": "ROTUNDA",
+   "clue": "Kruhová románská stavba"
+  },
+  {
+   "number": 9,
+   "dir": "ACROSS",
+   "row": 6,
+   "col": 2,
+   "answer": "METAFORA",
+   "clue": "Přenesení významu na základě podobnosti"
+  },
+  {
+   "number": 9,
+   "dir": "DOWN",
+   "row": 6,
+   "col": 2,
+   "answer": "MORAVA",
+   "clue": "Historická země i řeka"
+  },
+  {
+   "number": 10,
+   "dir": "DOWN",
+   "row": 6,
+   "col": 6,
+   "answer": "FRESKA",
+   "clue": "Malba do vlhké omítky"
+  },
+  {
+   "number": 11,
+   "dir": "ACROSS",
+   "row": 8,
+   "col": 1,
+   "answer": "PRINCEZNA",
+   "clue": "Královská dcera"
+  },
+  {
+   "number": 12,
+   "dir": "DOWN",
+   "row": 8,
+   "col": 12,
+   "answer": "LÉKAŘ",
+   "clue": "Doktor"
+  },
+  {
+   "number": 13,
+   "dir": "ACROSS",
+   "row": 10,
+   "col": 8,
+   "answer": "ČAPEK",
+   "clue": "Spisovatel, který dal světu slovo robot"
+  },
+  {
+   "number": 14,
+   "dir": "ACROSS",
+   "row": 11,
+   "col": 0,
+   "answer": "DRAK",
+   "clue": "Pohádková saň"
+  },
+  {
+   "number": 15,
+   "dir": "ACROSS",
+   "row": 12,
+   "col": 7,
+   "answer": "KUCHAŘ",
+   "clue": "Vaří v restauraci"
+  }
+ ],
+ "secret": {
+  "answer": "ODPOLEDNE",
+  "clue": "Část dne po obědě",
+  "cells": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    11
+   ],
+   [
+    4,
+    2
+   ],
+   [
+    4,
+    7
+   ],
+   [
+    6,
+    11
+   ],
+   [
+    8,
+    6
+   ],
+   [
+    9,
+    4
+   ],
+   [
+    9,
+    9
+   ],
+   [
+    10,
+    11
+   ]
+  ]
+ }
+}

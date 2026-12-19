@@ -1,0 +1,191 @@
+{
+ "id": "zakladni_09",
+ "pack": "zakladni",
+ "title": "Umění a vědění",
+ "difficulty": "HARD",
+ "width": 13,
+ "height": 13,
+ "rows": [
+  "##SFINGA#K#D#",
+  "####R###BALET",
+  "####O#M##R#L#",
+  "#PRINCEZNA#T#",
+  "#Y##I#T##V#A#",
+  "#RAKETA##A##S",
+  "#A#R##F##N##M",
+  "#M#U#KOMPAS#E",
+  "#I#Ž##R#R###T",
+  "#D#N#PARABOLA",
+  "HASIČ###H###N",
+  "###C####ARCHA",
+  "MOLEKULA#####"
+ ],
+ "clues": [
+  {
+   "number": 1,
+   "dir": "ACROSS",
+   "row": 0,
+   "col": 2,
+   "answer": "SFINGA",
+   "clue": "Lev s lidskou hlavou u pyramid"
+  },
+  {
+   "number": 2,
+   "dir": "DOWN",
+   "row": 0,
+   "col": 4,
+   "answer": "IRONIE",
+   "clue": "Skrytý výsměch"
+  },
+  {
+   "number": 3,
+   "dir": "DOWN",
+   "row": 0,
+   "col": 9,
+   "answer": "KARAVANA",
+   "clue": "Výprava velbloudů pouští"
+  },
+  {
+   "number": 4,
+   "dir": "DOWN",
+   "row": 0,
+   "col": 11,
+   "answer": "DELTA",
+   "clue": "Rozvětvené ústí řeky"
+  },
+  {
+   "number": 5,
+   "dir": "ACROSS",
+   "row": 1,
+   "col": 8,
+   "answer": "BALET",
+   "clue": "Taneční umělecké představení"
+  },
+  {
+   "number": 6,
+   "dir": "DOWN",
+   "row": 2,
+   "col": 6,
+   "answer": "METAFORA",
+   "clue": "Přenesení významu na základě podobnosti"
+  },
+  {
+   "number": 7,
+   "dir": "ACROSS",
+   "row": 3,
+   "col": 1,
+   "answer": "PRINCEZNA",
+   "clue": "Královská dcera"
+  },
+  {
+   "number": 7,
+   "dir": "DOWN",
+   "row": 3,
+   "col": 1,
+   "answer": "PYRAMIDA",
+   "clue": "Hrobka faraona"
+  },
+  {
+   "number": 8,
+   "dir": "ACROSS",
+   "row": 5,
+   "col": 1,
+   "answer": "RAKETA",
+   "clue": "Letí do vesmíru"
+  },
+  {
+   "number": 9,
+   "dir": "DOWN",
+   "row": 5,
+   "col": 3,
+   "answer": "KRUŽNICE",
+   "clue": "Body ve stejné vzdálenosti od středu"
+  },
+  {
+   "number": 10,
+   "dir": "DOWN",
+   "row": 5,
+   "col": 12,
+   "answer": "SMETANA",
+   "clue": "Skladatel cyklu Má vlast"
+  },
+  {
+   "number": 11,
+   "dir": "ACROSS",
+   "row": 7,
+   "col": 5,
+   "answer": "KOMPAS",
+   "clue": "Ukazuje sever"
+  },
+  {
+   "number": 12,
+   "dir": "DOWN",
+   "row": 7,
+   "col": 8,
+   "answer": "PRAHA",
+   "clue": "Hlavní město Česka"
+  },
+  {
+   "number": 13,
+   "dir": "ACROSS",
+   "row": 9,
+   "col": 5,
+   "answer": "PARABOLA",
+   "clue": "Graf kvadratické funkce"
+  },
+  {
+   "number": 14,
+   "dir": "ACROSS",
+   "row": 10,
+   "col": 0,
+   "answer": "HASIČ",
+   "clue": "Hasí požáry"
+  },
+  {
+   "number": 15,
+   "dir": "ACROSS",
+   "row": 11,
+   "col": 8,
+   "answer": "ARCHA",
+   "clue": "Noemova loď"
+  },
+  {
+   "number": 16,
+   "dir": "ACROSS",
+   "row": 12,
+   "col": 0,
+   "answer": "MOLEKULA",
+   "clue": "Skupina sloučených atomů"
+  }
+ ],
+ "secret": {
+  "answer": "TVORBA",
+  "clue": "Umělecká činnost",
+  "cells": [
+   [
+    1,
+    12
+   ],
+   [
+    4,
+    9
+   ],
+   [
+    7,
+    6
+   ],
+   [
+    8,
+    6
+   ],
+   [
+    9,
+    9
+   ],
+   [
+    11,
+    8
+   ]
+  ]
+ }
+}

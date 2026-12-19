@@ -1,0 +1,171 @@
+{
+ "id": "cesko_03",
+ "pack": "cesko",
+ "title": "Slavní Češi",
+ "difficulty": "HARD",
+ "width": 13,
+ "height": 13,
+ "rows": [
+  "#OLOMOUC###B#",
+  "#H######ČAPEK",
+  "#Ř##ŘÍP####R#",
+  "TELČ##O####O#",
+  "R###M#M##J#U#",
+  "D##KARLŠTEJN#",
+  "E###C#Á##Ž#K#",
+  "LIPNO#Z##I#A#",
+  "N#R#C#K##B###",
+  "Í#A#HRADČANY#",
+  "K#D#A####B###",
+  "##Ě##OSTRAVA#",
+  "##D##########"
+ ],
+ "clues": [
+  {
+   "number": 1,
+   "dir": "ACROSS",
+   "row": 0,
+   "col": 1,
+   "answer": "OLOMOUC",
+   "clue": "Hanácké město se sloupem Nejsvětější Trojice"
+  },
+  {
+   "number": 1,
+   "dir": "DOWN",
+   "row": 0,
+   "col": 1,
+   "answer": "OHŘE",
+   "clue": "Řeka tekoucí Karlovými Vary"
+  },
+  {
+   "number": 2,
+   "dir": "DOWN",
+   "row": 0,
+   "col": 11,
+   "answer": "BEROUNKA",
+   "clue": "Řeka tekoucí Berounem"
+  },
+  {
+   "number": 3,
+   "dir": "ACROSS",
+   "row": 1,
+   "col": 8,
+   "answer": "ČAPEK",
+   "clue": "Spisovatel, který dal světu slovo robot"
+  },
+  {
+   "number": 4,
+   "dir": "ACROSS",
+   "row": 2,
+   "col": 4,
+   "answer": "ŘÍP",
+   "clue": "Hora, na kterou vystoupil praotec Čech"
+  },
+  {
+   "number": 5,
+   "dir": "DOWN",
+   "row": 2,
+   "col": 6,
+   "answer": "POMLÁZKA",
+   "clue": "Spletené proutky na Velikonoce"
+  },
+  {
+   "number": 6,
+   "dir": "ACROSS",
+   "row": 3,
+   "col": 0,
+   "answer": "TELČ",
+   "clue": "Město s renesančním náměstím"
+  },
+  {
+   "number": 6,
+   "dir": "DOWN",
+   "row": 3,
+   "col": 0,
+   "answer": "TRDELNÍK",
+   "clue": "Točené pečivo z trhů"
+  },
+  {
+   "number": 7,
+   "dir": "DOWN",
+   "row": 4,
+   "col": 4,
+   "answer": "MACOCHA",
+   "clue": "Propast v Moravském krasu"
+  },
+  {
+   "number": 8,
+   "dir": "DOWN",
+   "row": 4,
+   "col": 9,
+   "answer": "JEŽIBABA",
+   "clue": "Čarodějnice z perníkové chaloupky"
+  },
+  {
+   "number": 9,
+   "dir": "ACROSS",
+   "row": 5,
+   "col": 3,
+   "answer": "KARLŠTEJN",
+   "clue": "Hrad pro korunovační klenoty"
+  },
+  {
+   "number": 10,
+   "dir": "ACROSS",
+   "row": 7,
+   "col": 0,
+   "answer": "LIPNO",
+   "clue": "Největší česká přehrada"
+  },
+  {
+   "number": 11,
+   "dir": "DOWN",
+   "row": 7,
+   "col": 2,
+   "answer": "PRADĚD",
+   "clue": "Nejvyšší hora Moravy"
+  },
+  {
+   "number": 12,
+   "dir": "ACROSS",
+   "row": 9,
+   "col": 4,
+   "answer": "HRADČANY",
+   "clue": "Pražská čtvrť s hradem"
+  },
+  {
+   "number": 13,
+   "dir": "ACROSS",
+   "row": 11,
+   "col": 5,
+   "answer": "OSTRAVA",
+   "clue": "Město černého uhlí"
+  }
+ ],
+ "secret": {
+  "answer": "ČECHY",
+  "clue": "Země praotce Čecha",
+  "cells": [
+   [
+    1,
+    8
+   ],
+   [
+    3,
+    1
+   ],
+   [
+    6,
+    4
+   ],
+   [
+    9,
+    4
+   ],
+   [
+    9,
+    11
+   ]
+  ]
+ }
+}

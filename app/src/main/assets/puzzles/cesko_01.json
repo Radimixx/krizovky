@@ -1,0 +1,163 @@
+{
+ "id": "cesko_01",
+ "pack": "cesko",
+ "title": "Hory a řeky",
+ "difficulty": "MEDIUM",
+ "width": 13,
+ "height": 13,
+ "rows": [
+  "##LIBUŠE#####",
+  "####R###ŠVEJK",
+  "####N#P####E#",
+  "KRAKONOŠ###S#",
+  "###R##M##J#E#",
+  "#V#KARLŠTEJN#",
+  "#Y#O##Á##Ž#Í#",
+  "#Š#N##Z#ŽIŽKA",
+  "BEROUNKA#B#Y#",
+  "#H#Š##A##A###",
+  "KRTEK####B###",
+  "#A###SMETANA#",
+  "#D###########"
+ ],
+ "clues": [
+  {
+   "number": 1,
+   "dir": "ACROSS",
+   "row": 0,
+   "col": 2,
+   "answer": "LIBUŠE",
+   "clue": "Bájná kněžna, věštkyně"
+  },
+  {
+   "number": 2,
+   "dir": "DOWN",
+   "row": 0,
+   "col": 4,
+   "answer": "BRNO",
+   "clue": "Moravská metropole"
+  },
+  {
+   "number": 3,
+   "dir": "ACROSS",
+   "row": 1,
+   "col": 8,
+   "answer": "ŠVEJK",
+   "clue": "Dobrý voják z Haškova románu"
+  },
+  {
+   "number": 4,
+   "dir": "DOWN",
+   "row": 1,
+   "col": 11,
+   "answer": "JESENÍKY",
+   "clue": "Pohoří s Pradědem"
+  },
+  {
+   "number": 5,
+   "dir": "DOWN",
+   "row": 2,
+   "col": 6,
+   "answer": "POMLÁZKA",
+   "clue": "Spletené proutky na Velikonoce"
+  },
+  {
+   "number": 6,
+   "dir": "ACROSS",
+   "row": 3,
+   "col": 0,
+   "answer": "KRAKONOŠ",
+   "clue": "Duch Krkonoš"
+  },
+  {
+   "number": 7,
+   "dir": "DOWN",
+   "row": 3,
+   "col": 3,
+   "answer": "KRKONOŠE",
+   "clue": "Pohoří s Krakonošem"
+  },
+  {
+   "number": 8,
+   "dir": "DOWN",
+   "row": 4,
+   "col": 9,
+   "answer": "JEŽIBABA",
+   "clue": "Čarodějnice z perníkové chaloupky"
+  },
+  {
+   "number": 9,
+   "dir": "DOWN",
+   "row": 5,
+   "col": 1,
+   "answer": "VYŠEHRAD",
+   "clue": "Pražské hradiště se Slavínem"
+  },
+  {
+   "number": 10,
+   "dir": "ACROSS",
+   "row": 5,
+   "col": 3,
+   "answer": "KARLŠTEJN",
+   "clue": "Hrad pro korunovační klenoty"
+  },
+  {
+   "number": 11,
+   "dir": "ACROSS",
+   "row": 7,
+   "col": 8,
+   "answer": "ŽIŽKA",
+   "clue": "Jednooký husitský vojevůdce"
+  },
+  {
+   "number": 12,
+   "dir": "ACROSS",
+   "row": 8,
+   "col": 0,
+   "answer": "BEROUNKA",
+   "clue": "Řeka tekoucí Berounem"
+  },
+  {
+   "number": 13,
+   "dir": "ACROSS",
+   "row": 10,
+   "col": 0,
+   "answer": "KRTEK",
+   "clue": "Kreslený hrdina Zdeňka Milera"
+  },
+  {
+   "number": 14,
+   "dir": "ACROSS",
+   "row": 11,
+   "col": 5,
+   "answer": "SMETANA",
+   "clue": "Skladatel cyklu Má vlast"
+  }
+ ],
+ "secret": {
+  "answer": "VLAST",
+  "clue": "Má ... od Smetany",
+  "cells": [
+   [
+    1,
+    9
+   ],
+   [
+    5,
+    6
+   ],
+   [
+    7,
+    12
+   ],
+   [
+    11,
+    5
+   ],
+   [
+    11,
+    8
+   ]
+  ]
+ }
+}
